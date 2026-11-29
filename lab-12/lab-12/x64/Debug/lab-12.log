@@ -1,0 +1,24 @@
+﻿  file.c
+C:\Users\User\source\repos\lab-12\lab-12\file.c(27,9): warning C4477: "printf": в строке форматирования "%lu" требуется аргумент типа "unsigned long", но вариативный аргумент "1" имеет тип "size_t"
+      C:\Users\User\source\repos\lab-12\lab-12\file.c(27,9):
+      рекомендуется использовать "%zu" в строке форматирования
+  
+C:\Users\User\source\repos\lab-12\lab-12\file.c(29,9): warning C4477: "printf": в строке форматирования "%lu" требуется аргумент типа "unsigned long", но вариативный аргумент "1" имеет тип "size_t"
+      C:\Users\User\source\repos\lab-12\lab-12\file.c(29,9):
+      рекомендуется использовать "%zu" в строке форматирования
+  
+C:\Users\User\source\repos\lab-12\lab-12\file.c(39,9): warning C4477: "printf": в строке форматирования "%g" требуется аргумент типа "double", но вариативный аргумент "2" имеет тип "int"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(41,9): warning C4477: "printf": в строке форматирования "%g" требуется аргумент типа "double", но вариативный аргумент "2" имеет тип "int"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(54,9): warning C4477: "printf": в строке форматирования "%g" требуется аргумент типа "double", но вариативный аргумент "2" имеет тип "int"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(58,9): warning C4477: "printf": в строке форматирования "%g" требуется аргумент типа "double", но вариативный аргумент "2" имеет тип "int"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(62,9): warning C4477: "printf": в строке форматирования "%g" требуется аргумент типа "double", но вариативный аргумент "2" имеет тип "int"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,22): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,27): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,32): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,37): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,47): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,52): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,57): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,62): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\source\repos\lab-12\lab-12\file.c(77,67): warning C4305: инициализация: усечение из "double" в "float"
+  lab-12.vcxproj -> C:\Users\User\source\repos\lab-12\x64\Debug\lab-12.exe
