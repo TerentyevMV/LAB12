@@ -1,0 +1,4 @@
+﻿  file.c
+C:\Users\User\source\repos\homework-from-lab-12\homework-from-lab-12\file.c(19,92): warning C4311: приведение типов: усечение указателя из "int *" в "int"
+C:\Users\User\source\repos\homework-from-lab-12\homework-from-lab-12\file.c(19,111): warning C4311: приведение типов: усечение указателя из "int *" в "int"
+  homework-from-lab-12.vcxproj -> C:\Users\User\source\repos\homework-from-lab-12\x64\Debug\homework-from-lab-12.exe
